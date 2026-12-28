@@ -11,6 +11,7 @@
 | [CVE-2025-61260](https://izzysec.github.io/codex-cli-config-injection-cve-2025-61260/) | OpenAI Codex CLI | Opening a cloned repo was enough for Codex CLI to load its local config and run the attacker's commands. |
 | [CVE-2026-95106](https://izzysec.github.io/gitea-duplicate-tree-cve-2026-95106/) | Gitea | A commit with two trees showed reviewers a clean file while checkout and CI ran a different one. |
 | [CVE-2026-105802](https://izzysec.github.io/git-lfs-config-injection-cve-2026-105802/) | Git LFS | A line break in a submodule URL wrote attacker settings into Git config, so a normal clone ran their code. |
+| [CVE-2026-144419](https://izzysec.github.io/istio-http2-method-case-cve-2026-144419/) | Istio | A rule blocking `POST` could be bypassed over HTTP/2 by writing the method as `post`. |
 
 More CVEs and write-ups on [izzysec.github.io](https://izzysec.github.io).
 
