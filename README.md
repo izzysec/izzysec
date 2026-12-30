@@ -18,7 +18,7 @@ More CVEs and write-ups on [izzysec.github.io](https://izzysec.github.io).
 
 **NullPal** (in development): AI-automated bug hunting.
 
-**[NullReport](https://nullreport.app)**: A self-hosted, AI-assisted pentest report generator. Findings become a reusable library and client data never leaves your machine. [Docs](https://docs.nullreport.app) · [GitHub](https://github.com/nullreport)
+**[NullReport](https://github.com/izzysec/nullreport)**: A free, open-source, self-hosted pentest report generator with AI drafting. Findings become a reusable library and client data never leaves your machine.
 
 **[ai-offensive-code-review](https://github.com/izzysec/ai-offensive-code-review)**: Maps a codebase's attack surface, traces data flows, and writes proof of concept notes you can check yourself.
 
