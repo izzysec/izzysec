@@ -20,7 +20,7 @@ More CVEs and write-ups on [izzysec.github.io](https://izzysec.github.io).
 
 **[NullReport](https://github.com/izzysec/nullreport)**: A free, open-source, self-hosted pentest report generator with AI drafting. Findings become a reusable library and client data never leaves your machine.
 
-**[ai-offensive-code-review](https://github.com/izzysec/ai-offensive-code-review)**: Maps a codebase's attack surface, traces data flows, and writes proof of concept notes you can check yourself.
+**[nullcode](https://github.com/izzysec/nullcode)**: Maps a codebase's attack surface, traces data flows, and writes proof of concept notes you can check yourself.
 
 ### Certifications
 
